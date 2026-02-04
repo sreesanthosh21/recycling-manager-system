@@ -20,6 +20,11 @@ Candidate evaluations are generated using structured AI prompts.
 Mock AI responses are used to simulate AI-based scoring as permitted
 by the assignment.
 
+## Candidate Data Generation
+40 realistic candidate profiles were generated using Faker.js.
+The generated output is stored in candidates.json and used as the base
+for evaluation and ranking logic.
+
 ## Dashboard
 A React + Mantine dashboard displays:
 - Candidate leaderboard
@@ -30,3 +35,5 @@ A React + Mantine dashboard displays:
 1. Run schema.sql in MySQL
 2. Run sample-data.sql
 3. Start frontend using `npm run dev`
+
+

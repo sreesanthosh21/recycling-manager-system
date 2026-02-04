@@ -4,7 +4,7 @@ export default function Leaderboard({ data }) {
   return (
     <>
       <Title order={3} mt="md" mb="sm">
-        Leaderboard
+        Top 10 Candidates
       </Title>
 
       <Table striped highlightOnHover>
@@ -16,15 +16,13 @@ export default function Leaderboard({ data }) {
           </tr>
         </thead>
         <tbody>
-          {data
-            .sort((a, b) => b.total - a.total)
-            .map((c, index) => (
-              <tr key={c.id}>
-                <td>{index + 1}</td>
-                <td>{c.name}</td>
-                <td>{c.total}</td>
-              </tr>
-            ))}
+          {data.map((c, index) => (
+            <tr key={c.id}>
+              <td>{index + 1}</td>
+              <td>{c.name}</td>
+              <td>{c.total}</td>
+            </tr>
+          ))}
         </tbody>
       </Table>
     </>
